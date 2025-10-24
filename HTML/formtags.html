@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>BUTTON</title>
+    </head>
+    <body>
+        <!-- BUTTON -->
+         <form>
+            <label>ENTER NAME: </label>
+            <input type = "text" name = "full_name" placeholder = "Enter Your Name: "/>
+            <br>
+            <!-- text area -->
+             <label>REVIEW:</label>
+             <br>
+             <textarea style="height:200px; width: 300px;" name = "message">
+                
+             </textarea>
+             <br>
+             <button type="button" name ="submit"onclick="alert('THANK YOU FOR SUBMITTING THE FORM')">submit</button>
+            <!-- onclick =  event handler; message displayed after clicking button -->
+             
+
+            <!-- SELECT -->
+             <br>
+             <label for ="cars">CHOOSE YOUR FAVOURITE CAR:</label>
+             <select name = "cars">
+                  <option value="volvo">Volvo</option>
+                  <option value ="Fiat">Fiat</option>
+                  <option value="Audi">Audi</option>
+             </select>
+             <br>
+             <!-- datalist -->
+             <label>Which browser are you using?</label>
+             <input list="Browser">
+             <datalist id = "Browser">
+                <option value = "chrome"></option>
+                <option value ="EDGE"></option>
+                <option  value="Firefox"></option>
+             </datalist>
+
+
+         </form>
+    </body>
+</html>

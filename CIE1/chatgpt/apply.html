@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply Now | Pavé Careers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <img src="PavéLogo-removebg-preview.png" alt="Pavé Logo">
+      </div>
+      <div class="title">
+        <h1>Pavé Careers</h1>
+        <p>Design your future with creativity and purpose</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Application Form -->
+  <section class="application-form">
+    <h2>Join Our Team</h2>
+    <form action="#" method="POST" enctype="multipart/form-data">
+      
+      <!-- Full Name -->
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <!-- Email -->
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your email address" required>
+
+      <!-- Phone -->
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+
+      <!-- Qualification Dropdown -->
+      <label for="qualification">Qualification</label>
+      <select id="qualification" name="qualification" required>
+        <option value="">Select</option>
+        <option value="btech">B.Tech / B.E.</option>
+        <option value="bsc">B.Sc</option>
+        <option value="ba">B.A</option>
+        <option value="other">Other</option>
+      </select>
+
+      <!-- Gender Radio Buttons -->
+      <label>Gender</label>
+      <div class="radio-group">
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+      </div>
+
+      <!-- Skills / Interests Checkboxes -->
+      <label>Skills / Interests</label>
+      <div class="checkbox-group">
+        <input type="checkbox" id="design" name="skills" value="design">
+        <label for="design">Design</label>
+
+        <input type="checkbox" id="uiux" name="skills" value="uiux">
+        <label for="uiux">UI/UX</label>
+
+        <input type="checkbox" id="marketing" name="skills" value="marketing">
+        <label for="marketing">Marketing</label>
+
+        <input type="checkbox" id="content" name="skills" value="content">
+        <label for="content">Content Creation</label>
+      </div>
+
+      <!-- Resume Upload -->
+      <label for="resume">Upload Resume</label>
+      <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+
+      <!-- Submit Button -->
+      <button type="submit">Submit Application</button>
+    </form>
+  </section>
+
+  <section class="main-page">
+  <h3>Return to Home Page</h3>
+  <a href="mainpage.html" class="home-button">Home Page</a>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>📩 Contact us: <a href="mailto:careers@pave.com">careers@pave.com</a></p>
+    <p>© 2025 Pavé. Designed with 💕 and purpose.</p>
+  </footer>
+
+</body>
+</html>

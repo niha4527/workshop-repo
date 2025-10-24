@@ -1,0 +1,89 @@
+<html>
+    <head>
+        <title>
+            STUDENT REGISTRATION FORM
+        </title>
+    </head>
+    <body>
+        <form>
+            <h3>STUDENT REGISTRATION FORM</h3>
+            <label>Student ID</label>
+            <input type = "number" name = "rollno" placeholder="Student ID number"/>
+            <br>
+            <br>
+            <label>STUDENT PHOTO</label>
+            <input type = "file" name="photo" placeholder="student photo"/>
+            <br>
+            <br>
+            <label>STUDENT NAME</label>
+            <input type = "text" name = "firstname" placeholder="first name"/>
+            <input type = "text" name ="lastname" placeholder="last name"/>
+            <br>
+            <br>
+            <label>FATHER'S NAME</label>
+            <input type = "text" name = "fname" placeholder="Father name"/>
+            <br>
+            <br>
+            <label>MOTHER'S NAME</label>
+            <input type = "text" name = "fname" placeholder="Mother name"/>
+            <br>
+            <br>
+            <label>AGE</label>
+            <input type = "number" name="age" placeholder = "Student age" />
+            <br>
+            <br>
+            <label>Date of Birth</label>
+            <input type = "date" name="dob" placeholder="date of birth"/>
+            <br>
+            <br>
+            <label>PHONE NUMBER</label>
+            <input type ="number" name="phone" placeholder="Student phone number"/>
+            <br>
+            <br>
+            <label>EMAIL</label>
+            <input type = "email" name="email" placeholder="Student email ID"/>
+            <br>
+            <br>
+            <label>GENDER</label>
+            <br>
+            Male:<input type ="radio" name="gender" value="MALE"/>
+            Female:<input type="radio" name = "gender"  value ="FEMALE"/>
+            Prefer not say:<input type="radio" name = "gender"  value ="NO"/>
+            <br>
+            <br>
+            <label>ELECTIVES</label>
+            <br>
+            AIML:<input type ="checkbox" name="AIML" value="AIML"/>
+            AI Data Science:<input type ="checkbox" name="ds" value="aids"/>
+            CLOUD COMPUTING:<input type ="checkbox" name="CC" value="CC"/>
+            CYBER SECURITY:<input type ="checkbox" name="CS" value="CS"/>
+            <br>
+            <br>
+            <label>CATEGORY</label>
+             <select name = "caste">
+                <option value = "GM">GM</option>
+                <option value ="SC">SC</option>
+                <option  value="ST">ST</option>
+                <option value ="OBC">OBC</option>
+             </select>
+             <br>
+             <br>
+             <label>CASTE</label>
+             <input list="CASTE">
+             <datalist id = "CASTE">
+                <option value = "Naidu"></option>
+                <option value ="Gowda"></option>
+                <option  value="lingayat"></option>
+             </datalist>
+             <br>
+             <br>
+             <label>ANY PROBLEMS:</label>
+             <br>
+             <textarea style="height: 200px; width:300px" name="review"></textarea>
+             <br>
+             <br>
+             <button type="button" name="submit" onclick="alert('Thank you')">SUBMIT</button>
+             <br>
+        </form>
+    </body>
+</html>

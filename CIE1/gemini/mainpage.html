@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavé Careers | Join Our Team</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom styles and Inter font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // New Pastel Scheme
+                        'pave-black': '#4a4e69', // Earthy Slate/Dark Text
+                        'pave-cream': '#f8f7f4', // Soft Cream Background
+                        'pave-accent': '#f4b9b2', // Muted Rose/Pastel Accent
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Georgia', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for elegance and mobile responsiveness */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f7f4; /* pave-cream (Soft Cream Background) */
+        }
+        .hero-background {
+            /* Changed placeholder image text color to contrast with the dark overlay */
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://placehold.co/1200x500/1a1a1a/ffffff?text=ELEVATING+FASHION');
+            background-size: cover;
+            background-position: center;
+        }
+        .container-padding {
+            padding: 4rem 1rem;
+        }
+        @media (min-width: 768px) {
+            .container-padding {
+                padding: 6rem 4rem;
+            }
+        }
+    </style>
+</head>
+<body class="text-pave-black">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-background h-96 flex items-center justify-center rounded-b-lg shadow-xl">
+        <div class="text-center p-6 bg-black bg-opacity-50 rounded-lg">
+            <h1 class="text-6xl font-serif text-white tracking-widest uppercase mb-2">Pavé Careers</h1>
+            <p class="text-xl text-pave-cream font-light">Shaping the future of luxury fashion.</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto container-padding">
+
+        <!-- Section 1: About the Company -->
+        <section class="mb-16">
+            <h2 class="text-4xl font-serif text-pave-accent mb-6 border-b pb-2 border-pave-accent">About Pavé</h2>
+            <div class="md:flex md:space-x-8">
+                <div class="md:w-1/2">
+                    <p class="mb-4 text-lg leading-relaxed">
+                        At Pavé, we don't just create fashion; we craft legacies. As a leading luxury house, we blend artisanal quality with disruptive innovation, setting trends rather than following them. Our culture is built on creativity, respect, and a commitment to excellence. We believe that true luxury lies in the details, and we seek dedicated individuals who share this passion.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Joining Pavé means becoming part of an elite team where your skills are valued, and your career trajectory is limitless. We are currently seeking a **Senior Brand Manager** to lead our newest collection launch and elevate our global presence.
+                    </p>
+                </div>
+                <div class="md:w-1/2 mt-6 md:mt-0">
+                    <!-- Note: Adjusted placeholder background color for better pastel scheme blending -->
+                    <img src="https://placehold.co/600x350/EAEAEA/4a4e69?text=PAVE+HQ" alt="Pavé office interior or modern workspace" class="w-full h-auto object-cover rounded-lg shadow-lg">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Job Description -->
+        <section class="mb-16 p-8 bg-white rounded-xl shadow-lg">
+            <h2 class="text-4xl font-serif text-pave-black mb-6 border-b pb-2 border-pave-black">The Opportunity: Senior Brand Manager</h2>
+            
+            <!-- Key Responsibilities -->
+            <div class="mb-8">
+                <h3 class="text-2xl font-semibold mb-3 text-pave-accent">Key Responsibilities</h3>
+                <ul class="list-disc list-inside space-y-2 ml-4 text-pave-black">
+                    <li>Develop and execute comprehensive global marketing strategies for new seasonal collections.</li>
+                    <li>Oversee budget management and resource allocation for all brand initiatives.</li>
+                    <li>Collaborate cross-functionally with design, sales, and PR teams to ensure brand consistency.</li>
+                    <li>Conduct market research and competitor analysis to identify new growth opportunities.</li>
+                    <li>Mentor and lead a team of Junior Brand Associates.</li>
+                </ul>
+            </div>
+
+            <!-- What We Offer -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-3 text-pave-accent">What We Offer</h3>
+                <ul class="list-disc list-inside space-y-2 ml-4 text-pave-black">
+                    <li>Highly competitive salary and performance-based bonuses.</li>
+                    <li>Generous annual fashion allowance and product discounts.</li>
+                    <li>Comprehensive health and wellness benefits package.</li>
+                    <li>Opportunities for international travel and professional development.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 3: Eligibility Criteria Table -->
+        <section class="mb-16">
+            <h2 class="text-4xl font-serif text-pave-accent mb-6 border-b pb-2 border-pave-accent">Eligibility & Requirements</h2>
+            
+            <div class="overflow-x-auto rounded-lg shadow-lg">
+                <table class="min-w-full bg-white border border-gray-200">
+                    <thead class="bg-pave-black text-white">
+                        <tr>
+                            <th class="py-3 px-6 text-left text-sm uppercase font-semibold tracking-wider rounded-tl-lg">Criterion</th>
+                            <th class="py-3 px-6 text-left text-sm uppercase font-semibold tracking-wider">Requirement</th>
+                            <th class="py-3 px-6 text-left text-sm uppercase font-semibold tracking-wider rounded-tr-lg">Mandatory</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-pave-cream transition duration-150">
+                            <td class="py-4 px-6 font-medium">Experience</td>
+                            <td class="py-4 px-6">Minimum 5 years in Brand Management (Luxury sector preferred).</td>
+                            <!-- Using pave-black for contrast on these text elements -->
+                            <td class="py-4 px-6 text-pave-black font-bold">Yes</td>
+                        </tr>
+                        <tr class="bg-gray-50 hover:bg-pave-cream transition duration-150">
+                            <td class="py-4 px-6 font-medium">Education</td>
+                            <td class="py-4 px-6">Bachelor's Degree in Marketing, Business, or related field. MBA is a plus.</td>
+                            <td class="py-4 px-6 text-pave-black font-bold">Yes</td>
+                        </tr>
+                        <tr class="hover:bg-pave-cream transition duration-150">
+                            <td class="py-4 px-6 font-medium">Language</td>
+                            <td class="py-4 px-6">Fluency in English (Written and Spoken). French or Italian proficiency is an asset.</td>
+                            <td class="py-4 px-6 text-pave-black font-bold">Yes</td>
+                        </tr>
+                        <tr class="bg-gray-50 hover:bg-pave-cream transition duration-150">
+                            <td class="py-4 px-6 font-medium">Portfolio</td>
+                            <td class="py-4 px-6">Proven track record of successful campaign management and brand growth.</td>
+                            <!-- Using pave-black for contrast on these text elements -->
+                            <td class="py-4 px-6 text-pave-black font-bold">Required</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <!-- Section 4: Call to Action -->
+        <section class="text-center pt-8 pb-16">
+            <p class="text-xl mb-6 font-light">Ready to redefine luxury? Your career starts here.</p>
+            <a href="#application-form" class="inline-block py-4 px-12 bg-pave-accent text-pave-black text-xl font-bold uppercase tracking-wider rounded-full shadow-2xl transform hover:scale-105 transition duration-300 ease-in-out border-2 border-pave-accent hover:bg-pave-black hover:text-white">
+                Apply Now
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pave-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            
+            <!-- Brand Info -->
+            <div class="mb-6 md:mb-0">
+                <h3 class="text-2xl font-serif text-pave-accent mb-2">Pavé Careers</h3>
+                <p class="text-sm text-gray-300">&copy; 2025 Pavé Luxury Group. All Rights Reserved.</p>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="space-y-2">
+                <p class="text-md">
+                    <strong class="text-pave-accent">Email:</strong> 
+                    <a href="mailto:careers@pave.com" class="hover:underline">careers@pave.com</a>
+                </p>
+                <p class="text-md">
+                    <strong class="text-pave-accent">Phone:</strong> 
+                    <a href="tel:+15551234567" class="hover:underline">(555) 123-4567</a>
+                </p>
+                <p class="text-md text-gray-300">
+                    <strong class="text-pave-accent">Location:</strong> Global Headquarters, Milan, IT
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
